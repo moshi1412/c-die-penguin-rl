@@ -1,5 +1,7 @@
 # 企鹅实机试走程序 · 队内审阅版
 
+[Newya 实机交接与运行命令](docs/NEWYA_HANDOFF_CN.md)
+
 这台企鹅有 10 个飞特总线舵机。Radxa 每 20 ms 读关节和 IMU，用 ONNX 计算下一组关节目标。程序报告的“缺包”表示在本次同步读的 8 ms 窗口内，主机没有收到某些 ID 的有效回复。重复缺包会触发保护，程序关闭力矩。
 
 ## 从哪里看代码
@@ -7,7 +9,7 @@
 - `scripts/newya_radxa_readonly.py` 中的 `read_joint_telemetry` 发起一次同步读取，`collect_servo_packets` 核对 ID 和校验和，`inspect_late_replies` 在下一次请求前补查迟到的有效回包。
 - `scripts/newya_radxa_driver.py` 中的 `watch_servo_bus` 提供卸力状态下的总线监测。`SupportedWalk.targets` 限制相邻目标的角度变化，`hold_test` 负责起步、处理漏读和停机，并记录停机前的指令。`--right-first-sync-read` 切换回包请求顺序。
 - `scripts/newya_runtime.py` 定义关节顺序、模型观测和 CPU ONNX 推理入口。
-- `newya_joints_home.csv` 是这台样机的实测标定，左腿 10–14，右腿 20–24。右踝拆装后更新为 `right_ankle,24,1,1630`。其他样机需单独标定。
+- `newya_joints_home.csv` 是这台样机当前试走使用的标定，左腿 10–14，右腿 20–24，右踝为 1596 ticks。接线对照当时使用的右踝拆装后参考值为 1630 ticks，旧表保存在 `calibration/archive/early_home_post_ankle_refit.csv`。其他样机需单独标定。
 
 ## 两次接线对照
 
