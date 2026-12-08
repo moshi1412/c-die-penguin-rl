@@ -1,0 +1,278 @@
+{
+  "task": "Mjlab-SlowStraight-Flat-Newya",
+  "stance": "nominal XML kinematics after applying current task offsets, before contact settling and randomization",
+  "axes": "mm; X forward, Y robot left, Z up; origin midway between sole bounding-box centers in XY, lowest sole vertex in Z",
+  "pitch_deg": -10.499999999999998,
+  "total_g": 725.01,
+  "masses_g": {
+    "trunk_base": 463.0,
+    "yaw2roll": 24.646,
+    "hip_l": 5.439,
+    "upper_leg_left": 51.162,
+    "leg": 23.367,
+    "ankle_left": 26.391,
+    "bearing_roll": 24.646,
+    "hip_l_2": 5.439,
+    "upper_leg_right": 51.162,
+    "leg_2": 23.367,
+    "ankle_right": 26.391
+  },
+  "trunk_added_parts_g": {
+    "black_shell": 160.0,
+    "belly": 20.0,
+    "control_board": 20.0,
+    "left_wing": 45.0,
+    "right_wing": 45.0
+  },
+  "com_mm": [
+    0.832,
+    0.03,
+    108.711
+  ],
+  "trunk_origin_mm": [
+    22.633,
+    0.0,
+    110.146
+  ],
+  "imu_mm": [
+    4.663,
+    0.066,
+    91.867
+  ],
+  "foot_bounds_mm": {
+    "left": [
+      [
+        -27.003,
+        29.255,
+        0.0
+      ],
+      [
+        27.003,
+        70.354,
+        12.934
+      ]
+    ],
+    "right": [
+      [
+        -27.003,
+        -70.354,
+        0.0
+      ],
+      [
+        27.003,
+        -29.255,
+        12.934
+      ]
+    ]
+  },
+  "sole_envelope_up_to_1mm_xy_bounds_mm": {
+    "left": [
+      [
+        -21.123,
+        32.653
+      ],
+      [
+        21.083,
+        48.447
+      ]
+    ],
+    "right": [
+      [
+        -21.123,
+        -48.447
+      ],
+      [
+        21.083,
+        -32.653
+      ]
+    ]
+  },
+  "foot_sites_mm": [
+    [
+      -7.012,
+      50.415,
+      1.213
+    ],
+    [
+      -7.012,
+      -50.415,
+      1.213
+    ]
+  ],
+  "foot_center_width_mm": 99.609,
+  "foot_inside_gap_mm": 58.511,
+  "joints": {
+    "left_hip_yaw": {
+      "q_deg": 0.0,
+      "anchor_mm": [
+        29.443,
+        17.5,
+        106.323
+      ],
+      "positive_axis_world": [
+        0.182,
+        0.0,
+        -0.983
+      ],
+      "xml_limits_deg": [
+        -25.0,
+        30.0
+      ]
+    },
+    "left_hip_roll": {
+      "q_deg": 0.0,
+      "anchor_mm": [
+        47.945,
+        17.5,
+        97.04
+      ],
+      "positive_axis_world": [
+        0.983,
+        0.0,
+        0.182
+      ],
+      "xml_limits_deg": [
+        -22.0,
+        22.0
+      ]
+    },
+    "left_hip_pitch": {
+      "q_deg": 2.3,
+      "anchor_mm": [
+        29.755,
+        42.5,
+        93.668
+      ],
+      "positive_axis_world": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "xml_limits_deg": [
+        -90.0,
+        90.0
+      ]
+    },
+    "left_knee": {
+      "q_deg": -14.3,
+      "anchor_mm": [
+        -2.519,
+        38.5,
+        66.79
+      ],
+      "positive_axis_world": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "xml_limits_deg": [
+        -90.0,
+        90.0
+      ]
+    },
+    "left_ankle": {
+      "q_deg": -6.028,
+      "anchor_mm": [
+        -6.982,
+        64.5,
+        25.028
+      ],
+      "positive_axis_world": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "xml_limits_deg": [
+        -90.0,
+        90.0
+      ]
+    },
+    "right_hip_yaw": {
+      "q_deg": 0.0,
+      "anchor_mm": [
+        29.443,
+        -17.5,
+        106.323
+      ],
+      "positive_axis_world": [
+        0.182,
+        0.0,
+        -0.983
+      ],
+      "xml_limits_deg": [
+        -30.0,
+        25.0
+      ]
+    },
+    "right_hip_roll": {
+      "q_deg": 0.0,
+      "anchor_mm": [
+        47.945,
+        -17.5,
+        97.04
+      ],
+      "positive_axis_world": [
+        0.983,
+        -0.0,
+        0.182
+      ],
+      "xml_limits_deg": [
+        -22.0,
+        22.0
+      ]
+    },
+    "right_hip_pitch": {
+      "q_deg": -2.3,
+      "anchor_mm": [
+        29.755,
+        -42.5,
+        93.668
+      ],
+      "positive_axis_world": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "xml_limits_deg": [
+        -90.0,
+        90.0
+      ]
+    },
+    "right_knee": {
+      "q_deg": 14.3,
+      "anchor_mm": [
+        -2.519,
+        -38.5,
+        66.79
+      ],
+      "positive_axis_world": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "xml_limits_deg": [
+        -90.0,
+        90.0
+      ]
+    },
+    "right_ankle": {
+      "q_deg": 6.028,
+      "anchor_mm": [
+        -6.982,
+        -64.5,
+        25.028
+      ],
+      "positive_axis_world": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "xml_limits_deg": [
+        -90.0,
+        90.0
+      ]
+    }
+  },
+  "simulation_dt_s": 0.005,
+  "action_decimation": 4
+}
