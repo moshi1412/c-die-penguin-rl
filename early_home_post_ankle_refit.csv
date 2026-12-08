@@ -1,0 +1,11 @@
+joint,id,direction,home_ticks
+left_hip_yaw,10,1,2257
+left_hip_roll,11,1,2040
+left_hip_pitch,12,1,1679
+left_knee,13,1,2232
+left_ankle,14,1,2046
+right_hip_yaw,20,1,2108
+right_hip_roll,21,1,2077
+right_hip_pitch,22,1,2105
+right_knee,23,1,1876
+right_ankle,24,1,1630
